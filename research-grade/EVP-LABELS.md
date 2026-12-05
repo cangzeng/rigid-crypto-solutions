@@ -2,6 +2,8 @@
 
 **EVP: F0** — Meta-framework. This document defines the labeling system itself.
 
+> **NOT-FOR-PRODUCTION** — All artifacts in `research-grade/` are research-grade implementations. They are NOT suitable for production use. No warranty, no audit, no liability.
+
 Every artifact in `research-grade/` must display its EVP label in the first line. Missing EVP label = not admitted.
 
 ---
